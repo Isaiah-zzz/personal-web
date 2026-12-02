@@ -18,6 +18,16 @@ export function Projects() {
     },
     {
       id: 2,
+      title: 'VR 3D Design Tool',
+      description: 'A modular VR 3D design tool with functions like object creation, manipulation, and editing in immersive environments.',
+      image: '/VR_design.png',
+      tech: ['Unity', 'C#', 'VR', '3D Design', 'UI/UX', 'XR Interaction Toolkit'],
+      github: 'https://drive.google.com/file/d/1hCWeqHVpEa4HCzCz7FDMKj8IcNCfQHn_/view',
+      live: 'https://drive.google.com/file/d/1Wd37EARwVDjEmwnahAL77aWr4mV0FLKf/view',
+      featured: false
+    },
+    {
+      id: 3,
       title: '2D Platformer (Against The Grain)',
       description: '2D platformer that combines exploration, puzzle-solving, and combat mechanics with original music and artwork.',
       image: '/ATG.jpg',
@@ -27,23 +37,13 @@ export function Projects() {
       featured: false
     },
     {
-      id: 3,
+      id: 4,
       title: 'UNIX Shell',
       description: 'WSH (Wisconsin Shell) is a command-line interpreter written in C that provides a Unix-like shell environment with support for process management, built-in commands, variable handling, and I/O redirection.',
       image: '/shell.jpeg',
       tech: ['C', 'OS', 'Shell'],
       github: 'https://github.com/Isaiah-zzz/unix-shell',
       live: 'https://github.com/Isaiah-zzz/unix-shell',
-      featured: false
-    },
-    {
-      id: 4,
-      title: 'Portfolio Website',
-      description: 'Personal portfolio with animated interactions and responsive design.',
-      image: '/personalweb.png',
-      tech: ['React', 'Typescript', 'Tailwind CSS', 'Motion', 'UI Libraries'],
-      github: 'https://github.com/Isaiah-zzz/personal-web',
-      live: '#',
       featured: false
     },
     {
